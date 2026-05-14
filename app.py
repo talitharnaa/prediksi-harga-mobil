@@ -14,7 +14,7 @@ except FileNotFoundError:
 # =========================================================
 # 2. Judul Aplikasi & Konfigurasi Halaman
 # =========================================================
-st.set_page_config(page_title="Prediksi Harga Mobil", page_icon="🚗")
+st.set_page_config(page_title="Prediksi Harga Mobil")
 st.title("Prediksi Harga Mobil")
 st.write("Aplikasi ini memprediksi harga mobil berdasarkan spesifikasi mesinnya.")
 st.markdown("---")
